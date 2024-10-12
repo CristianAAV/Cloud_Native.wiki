@@ -38,11 +38,11 @@
 
 # Entrega 3
 
-* [Modelo de componentes](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/s202414-proyecto-grupo5/wiki/Modelo-de-Componentes-Entrega-3).
-* [Modelo de despliegue](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/s202414-proyecto-grupo5/wiki/Modelo-de-Despliegue-Entrega-3).
-* [Descripción de nuevos componentes](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/s202414-proyecto-grupo5/wiki/Descripcion-de-nuevos-componentes-%E2%80%90-Entrega-3).
-* [Documentación patrón solución requerimiento 6](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/s202414-proyecto-grupo5/wiki/RF006-%E2%80%90-Patrones).
-* [Explicación del proceso paso a paso de la solución requerimiento 6](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/s202414-proyecto-grupo5/wiki/RF006-%E2%80%90-Diagrama-Secuencia).
-* [Documentación patrón solución requerimiento 7](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/s202414-proyecto-grupo5/wiki/RF007-‐-Patrones).
-* [Explicación del proceso paso a paso de la solución requerimiento 7](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/s202414-proyecto-grupo5/wiki/RF007-‐-Diagrama-Secuencia).
+* [Modelo de componentes](https://github.com/CristianAAV/Cloud_Native/wiki/Modelo-de-Componentes-Entrega-3).
+* [Modelo de despliegue](https://github.com/CristianAAV/Cloud_Native/wiki/Modelo-de-Despliegue-Entrega-3).
+* [Descripción de nuevos componentes](https://github.com/CristianAAV/Cloud_Native/wiki/Descripcion-de-nuevos-componentes-%E2%80%90-Entrega-3).
+* [Documentación patrón solución requerimiento 6](https://github.com/CristianAAV/Cloud_Native/wiki/RF006-%E2%80%90-Patrones).
+* [Explicación del proceso paso a paso de la solución requerimiento 6](https://github.com/CristianAAV/Cloud_Native/wiki/RF006-%E2%80%90-Diagrama-Secuencia).
+* [Documentación patrón solución requerimiento 7](https://github.com/CristianAAV/Cloud_Native/wiki/RF007-%E2%80%90-Patrones).
+* [Explicación del proceso paso a paso de la solución requerimiento 7](https://github.com/CristianAAV/Cloud_Native/wiki/RF007-%E2%80%90-Diagrama-Secuencia).
 
