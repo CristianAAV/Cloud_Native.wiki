@@ -17,6 +17,11 @@
 
 
 # Documentación técnica
+## Entrega 1
+
+* asd
+* asd
+* asd
 
 ## Entrega 2
 
