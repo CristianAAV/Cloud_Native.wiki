@@ -1,0 +1,21 @@
+| **Componente**               | **Servicio de email**                                                                                                                                                                                                                   |
+|------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Código/Id del componente**  | email-service                                                                                                                                                                                                                            |
+| **Tipo**                     | Servicio                                                                                                                                                                                                                                 |
+| **Responsabilidad**          | Responsable de notificar por medio de correo electrónico la inscripción de tarjetas y verificación de usuarios.                                                                                                                           |
+| **Consideraciones de diseño**| 1. Utiliza un servicio de correo SMTP estándar, lo que simplifica la integración pero puede limitar la escalabilidad si el volumen de correos aumenta significativamente. Considerar un servicio de correo más robusto en caso de un incremento en la carga.<br>2. Este servicio introduce una dependencia directa del servicio de correo electrónico externo, lo que significa que cualquier fallo en el servidor SMTP puede afectar la funcionalidad crítica del sistema.<br>3. La configuración y manejo de las credenciales de correo electrónico son críticas y pueden ser un punto débil en términos de seguridad. Asegurarse de que las credenciales estén bien protegidas y que se implementen prácticas de rotación de claves regularmente. |
+| **Integraciones**            | Este servicio se comunica con el protocolo HTTP con los servicios rf-006 y rf-007 y por medio de SMTP con el servidor de correos.                                                                                                          |
+
+
+
+| **Requerimiento**                   | email-service                                                                                          |
+|-------------------------------------|--------------------------------------------------------------------------------------------------------|
+| **Patrón utilizado**                | MVC (Modelo-Vista-Controlador)                                                                         |
+| **Justificación**                   | El patrón MVC se utiliza para separar las responsabilidades dentro del servicio de email. Este patrón facilita la organización del código, mejora la mantenibilidad y permite un desarrollo más estructurado. El controlador maneja la lógica de la aplicación y las interacciones, el servicio gestiona la lógica de envío de correos, y la vista está ausente ya que no hay una interfaz de usuario en este contexto. |
+| **Atributos de Calidad favorecidos**| 1. **Mantenibilidad:** Al separar las responsabilidades, es más fácil realizar cambios y agregar nuevas funcionalidades sin afectar otras partes del sistema.<br>2. **Escalabilidad:** La organización modular del código facilita la adición de nuevas características y la adaptación del servicio a futuros requisitos. |
+| **Atributos de Calidad desfavorecidos** | 1. **Complejidad:** La implementación del patrón MVC puede añadir complejidad innecesaria en servicios simples, como el envío de correos electrónicos, donde la separación de responsabilidades podría ser vista como un overhead en lugar de un beneficio significativo.<br>2. **Rendimiento:** La separación en componentes puede introducir overhead en términos de tiempo de respuesta, aunque este impacto es mínimo en la mayoría de los casos. |
+| **Componentes involucrados**        | rf-006, rf-007, servidor SMTP.                                                                          |
+
+
+![image](https://github.com/user-attachments/assets/e599e615-e83a-4430-bfbc-56b171ce8eb3)
+
