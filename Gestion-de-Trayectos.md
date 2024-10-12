@@ -8,7 +8,7 @@ El servicio de gestión de trayectos permite crear trayectos (rutas) para ser us
 2. [Ejecución](#ejecución)
 3. [Uso](#uso)
 4. [Pruebas](#pruebas)
-5. [Otras caracteristicas](#Otras\_Características)
+5. [Otras caracteristicas](#Otras-Características)
 6. [Autor](#autor)
 
 ## Estructura
