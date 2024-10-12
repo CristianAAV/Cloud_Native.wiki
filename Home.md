@@ -19,10 +19,10 @@
 # Documentación técnica
 ## Entrega 1
 
-* [Gestion de ofertas](https://github.com/CristianAAV/Cloud_Native/wiki/Gestion-de-ofertas)
-* [Gestión de Publicaciones](https://github.com/CristianAAV/Cloud_Native/wiki/Gesti%C3%B3n-de-Publicaciones)
-* [Gestion de Trayectos](https://github.com/CristianAAV/Cloud_Native/wiki/Gestion-de-Trayectos)
-* [Gestión de Usuarios](https://github.com/CristianAAV/Cloud_Native/wiki/Gesti%C3%B3n-de-Usuarios)
+* [Gestion de ofertas](https://github.com/CristianAAV/Cloud_Native/wiki/Gestion-de-ofertas).
+* [Gestión de Publicaciones](https://github.com/CristianAAV/Cloud_Native/wiki/Gesti%C3%B3n-de-Publicaciones).
+* [Gestion de Trayectos](https://github.com/CristianAAV/Cloud_Native/wiki/Gestion-de-Trayectos).
+* [Gestión de Usuarios](https://github.com/CristianAAV/Cloud_Native/wiki/Gesti%C3%B3n-de-Usuarios).
 
 ## Entrega 2
 
