@@ -26,13 +26,13 @@
 
 ## Entrega 2
 
-* [Modelo de componentes](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/s202414-proyecto-grupo5/wiki/E2-%E2%80%90-Modelo-componentes).
-* [Modelo de despliegue](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/s202414-proyecto-grupo5/wiki/DIAGRAMA-DE-DESPLIEGUE-%E2%80%90-E2).
-* [Descripción de nuevos componentes](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/s202414-proyecto-grupo5/wiki/DOCUMENTACION-COMPONENTES-%E2%80%90-E2).
+* [Modelo de componentes](https://github.com/CristianAAV/Cloud_Native/wiki/E2-%E2%80%90-Modelo-componentes).
+* [Modelo de despliegue](https://github.com/CristianAAV/Cloud_Native/wiki/Editing-DIAGRAMA-DE-DESPLIEGUE-%E2%80%90-E2).
+* [Descripción de nuevos componentes](https://github.com/CristianAAV/Cloud_Native/wiki/DOCUMENTACION-COMPONENTES-%E2%80%90-E2).
 * [Documentación patrón solución requerimiento 1](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/s202414-proyecto-grupo5/wiki/Documentaci%C3%B3n-patr%C3%B3n-soluci%C3%B3n-requerimiento-1--%E2%80%90-E2).
-* [Explicación del proceso paso a paso de la solución requerimiento 1](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/s202414-proyecto-grupo5/wiki/RF003-%E2%80%90-DIAGRAMA-DE-SECUENCIA-%E2%80%90-E2).
-* [Documentación patrón solución requerimiento 2](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/s202414-proyecto-grupo5/wiki/DOCUMENTACION-COMPONENTES-%E2%80%90-E3).
-* [Explicación del proceso paso a paso de la solución requerimiento 2](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/s202414-proyecto-grupo5/wiki/RF%E2%80%90004).
+* [Explicación del proceso paso a paso de la solución requerimiento 1](https://github.com/CristianAAV/Cloud_Native/wiki/Documentaci%C3%B3n-patr%C3%B3n-soluci%C3%B3n-requerimiento-1--%E2%80%90-E2).
+* [Documentación patrón solución requerimiento 2](https://github.com/CristianAAV/Cloud_Native/wiki/RF003-%E2%80%90-DIAGRAMA-DE-SECUENCIA-%E2%80%90-E2).
+* [Explicación del proceso paso a paso de la solución requerimiento 2](https://github.com/CristianAAV/Cloud_Native/wiki/DOCUMENTACION-COMPONENTES-%E2%80%90-E3).
 * [Documentación patrón solución requerimiento 3](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/s202414-proyecto-grupo5/wiki/Documentación-patrón-solución-requerimiento-3(rf005)-‐-E2).
 * [Explicación del proceso paso a paso de la solución requerimiento 3](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/s202414-proyecto-grupo5/wiki/RF005-‐-DIAGRAMA-DE-SECUENCIA-‐-E2).
 
