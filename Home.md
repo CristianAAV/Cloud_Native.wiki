@@ -33,8 +33,8 @@
 * [Explicación del proceso paso a paso de la solución requerimiento 1](https://github.com/CristianAAV/Cloud_Native/wiki/Documentaci%C3%B3n-patr%C3%B3n-soluci%C3%B3n-requerimiento-1--%E2%80%90-E2).
 * [Documentación patrón solución requerimiento 2](https://github.com/CristianAAV/Cloud_Native/wiki/RF003-%E2%80%90-DIAGRAMA-DE-SECUENCIA-%E2%80%90-E2).
 * [Explicación del proceso paso a paso de la solución requerimiento 2](https://github.com/CristianAAV/Cloud_Native/wiki/DOCUMENTACION-COMPONENTES-%E2%80%90-E3).
-* [Documentación patrón solución requerimiento 3](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/s202414-proyecto-grupo5/wiki/Documentación-patrón-solución-requerimiento-3(rf005)-‐-E2).
-* [Explicación del proceso paso a paso de la solución requerimiento 3](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/s202414-proyecto-grupo5/wiki/RF005-‐-DIAGRAMA-DE-SECUENCIA-‐-E2).
+* [Documentación patrón solución requerimiento 3](https://github.com/CristianAAV/Cloud_Native/wiki/Documentaci%C3%B3n-patr%C3%B3n-soluci%C3%B3n-requerimiento-3(rf005)-%E2%80%90-E2).
+* [Explicación del proceso paso a paso de la solución requerimiento 3](https://github.com/CristianAAV/Cloud_Native/wiki/RF005-%E2%80%90-DIAGRAMA-DE-SECUENCIA-%E2%80%90-E2).
 
 # Entrega 3
 
