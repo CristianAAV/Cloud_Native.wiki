@@ -7,7 +7,7 @@ Este servicio corresponde a la creación de publicaciones de rutas, su consulta 
 1. [Estructura](#estructura)
 2. [Ejecución](#ejecución)
 3. [Uso](#uso)
-4. [Otras Caracteristicas](#Otras\_Caracteristicas)
+4. [Otras Caracteristicas](#otras-caracteristicas)
 5. [Autor](#autor)
 
 
